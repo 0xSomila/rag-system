@@ -1,4 +1,4 @@
-# Ask the Handbook
+# RAG System
 
 Ask a question in everyday words and get a short answer from a company's own documents,
 with sources. When two documents disagree, it says so and tells you which one wins. When the
