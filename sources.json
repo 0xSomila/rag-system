@@ -1,0 +1,10 @@
+{
+  "policies.md": {"title": "Company Policies", "date": "2026-02-10", "approved": true},
+  "price-list-2026.md": {"title": "Price List 2026", "date": "2026-03-01", "approved": "prices"},
+  "price-list-2025.md": {"title": "Price List 2025", "date": "2025-02-01"},
+  "rental-guide.md": {"title": "Rental Guide", "date": "2026-01-15"},
+  "electric-bicycles.md": {"title": "Electric Bicycle Guide", "date": "2026-04-20"},
+  "meeting-notes-may.md": {"title": "Shop Meeting Notes", "date": "2026-05-04"},
+  "staff-guide.docx": {"title": "Staff Guide", "date": "2024-08-12"},
+  "workshop-safety.pdf": {"title": "Workshop Safety Sheet", "date": "2025-11-03"}
+}

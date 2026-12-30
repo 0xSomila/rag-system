@@ -1,0 +1,8 @@
+anthropic==2.25.0
+chromadb==1.5.9
+minsearch==0.2.0
+numpy==2.6.0
+pypdf==7.4.2
+python-docx==1.2.0
+python-dotenv==1.2.5
+requests==2.34.2
